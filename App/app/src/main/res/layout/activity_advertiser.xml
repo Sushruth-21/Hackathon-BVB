@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/tvUserInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome, [Name] ([ID])"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnToggleAdvertise"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:text="Start Advertising"
+        android:textSize="20sp"
+        android:background="@drawable/btn_circle_green"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:id="@+id/tvAdvertiseStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Status: Stopped"
+        android:textSize="16sp"/>
+
+</LinearLayout>

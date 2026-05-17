@@ -1,0 +1,46 @@
+[
+    {
+        "date": "Migrated",
+        "time": "00:00:00",
+        "place": "Legacy Data",
+        "session_start": "2025-11-08T18:40:35.221437",
+        "records": [
+            {
+                "name": "Sushruth",
+                "usn": "2jh23ai053",
+                "timestamp": "2025-11-08T13:25:43.496367",
+                "status": "Present",
+                "token": "23ai053"
+            },
+            {
+                "name": "Abdul",
+                "usn": "2jh23ai001",
+                "timestamp": "2025-11-08T13:27:01.152122",
+                "status": "Present",
+                "token": "23ai001"
+            },
+            {
+                "name": "Sam",
+                "usn": "2jh23ai041",
+                "timestamp": "2025-11-08T13:55:00.616781",
+                "status": "Present",
+                "token": "23ai041"
+            }
+        ]
+    },
+    {
+        "date": "2025-11-08",
+        "time": "18:40:35",
+        "place": "Test Lab",
+        "session_start": "2025-11-08T18:40:35.221352",
+        "records": [
+            {
+                "name": "Test User",
+                "usn": "2jh23AI999",
+                "token": "23AI999",
+                "timestamp": "2025-11-08T18:40:35.221354",
+                "status": "Present"
+            }
+        ]
+    }
+]
