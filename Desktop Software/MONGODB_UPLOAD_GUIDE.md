@@ -54,7 +54,7 @@ The app connects to **MongoDB Atlas** cloud database:
 ```
 Database: attendance_tracker
 Collection: sessions
-URL: mongodb+srv://cluster0.uajjoen.mongodb.net/
+URL: YOUR MONGODB DATABASE URL
 ```
 
 ## Uploaded Data Format
