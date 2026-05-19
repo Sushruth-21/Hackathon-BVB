@@ -7,7 +7,7 @@ from datetime import datetime
 import json
 
 # MongoDB Configuration
-MONGODB_URL = "mongodb+srv://haxi:haxi19204104@cluster0.uajjoen.mongodb.net/?appName=Cluster0"
+MONGODB_URL = " Paste it here"
 DATABASE_NAME = "attendance_tracker"
 COLLECTION_NAME = "sessions"
 
